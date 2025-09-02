@@ -1,9 +1,9 @@
+import Welcome from "~/welcome/welcome";
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
+    { title: "San Studio" },
     { name: "description", content: "Welcome to React Router!" },
   ];
 }
